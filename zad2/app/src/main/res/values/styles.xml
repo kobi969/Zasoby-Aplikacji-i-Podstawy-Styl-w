@@ -1,0 +1,8 @@
+<resources>
+    <style name="HeaderTextStyle">
+        <item name="android:textSize">@dimen/header_text_size</item>
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_marginBottom">@dimen/header_margin_bottom</item>
+    </style>
+</resources>

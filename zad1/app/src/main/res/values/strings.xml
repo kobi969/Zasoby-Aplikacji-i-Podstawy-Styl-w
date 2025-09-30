@@ -1,0 +1,5 @@
+<resources>
+    <string name="hint_username">Nazwa użytkownika</string>
+    <string name="hint_password">Hasło</string>
+    <string name="button_login">Zaloguj się</string>
+</resources>
